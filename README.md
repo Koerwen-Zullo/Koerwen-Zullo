@@ -1,15 +1,67 @@
-# 💫 About Me:
-Transient Rental Reservation and Booking Management System. Looking to collaborate for developers who excel at scaling and system design to further develop these skillsets of mine. Currently learning Vite + Supabase serverless stack to deploy and iterate faster and focus purely on system design  and real estate booking niche.<br>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo hero visual" />
+</p>
 
+<p align="center"><b>Koerwen Zullo</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Koerwen-Zullo&theme=aura&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Koerwen-Zullo&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Koerwen-Zullo&theme=aura&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center"><a href="https://github.com/koerwen-zullo">GitHub</a></p>
 
----
-[![](https://komarev.com/ghpvc/?username=Koerwen-Zullo&icon=2&color=4)](https://visitcount.itsvg.in)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo projects visual" />
+</p>
+
+- [Koerwen-Zullo](https://github.com/Koerwen-Zullo/Koerwen-Zullo) · ★ 0
+- [Quick-Bites](https://github.com/Koerwen-Zullo/Quick-Bites) · ★ 0
+- [QT-Creator-Hotel-System](https://github.com/Koerwen-Zullo/QT-Creator-Hotel-System) · ★ 0
+- [practice-jwt-authentication](https://github.com/Koerwen-Zullo/practice-jwt-authentication) · ★ 0
+- [Activity4](https://github.com/Koerwen-Zullo/Activity4) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>5</b> public repositories, <b>0</b> stars, <b>34</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=koerwen-zullo&theme=neon" alt="koerwen-zullo contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Koerwen Zullo · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
