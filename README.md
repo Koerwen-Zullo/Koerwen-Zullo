@@ -51,15 +51,6 @@
   <img src="https://www.gitskins.com/api/section/stack?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo stack visual" />
 </p>
  
-## By the numbers
- 
-<b>5</b> public repositories, <b>0</b> stars, <b>34</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
- 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo stats visual" />
-</p>
-
- 
 ## Activity
  
 <p align="center">
