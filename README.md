@@ -7,7 +7,9 @@
 > Technical founder
  
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo hero visual" />
+  <p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fu%3De8250e8e3fbadb9fc615ce573d2d795bda7e78dc%26v%3D4" alt="koerwen-zullo hero visual" />
+</p>
 </p>
  
 </div>
