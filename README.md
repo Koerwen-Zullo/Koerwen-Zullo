@@ -75,7 +75,5 @@
   <img src="https://www.gitskins.com/api/section/social?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo social visual" />
 </p>
  
-<a href="https://github.com/koerwen-zullo">GitHub</a>
- 
 <p align="center"><sub>Koerwen Zullo · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
  
