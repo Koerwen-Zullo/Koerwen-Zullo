@@ -14,12 +14,6 @@
   <img src="https://www.gitskins.com/api/section/projects?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo projects visual" />
 </p>
 
-- [Koerwen-Zullo](https://github.com/Koerwen-Zullo/Koerwen-Zullo) · ★ 0
-- [Quick-Bites](https://github.com/Koerwen-Zullo/Quick-Bites) · ★ 0
-- [QT-Creator-Hotel-System](https://github.com/Koerwen-Zullo/QT-Creator-Hotel-System) · ★ 0
-- [practice-jwt-authentication](https://github.com/Koerwen-Zullo/practice-jwt-authentication) · ★ 0
-- [Activity4](https://github.com/Koerwen-Zullo/Activity4) · ★ 0
-
 </details>
 
 <details>
