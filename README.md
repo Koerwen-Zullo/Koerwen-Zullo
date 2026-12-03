@@ -14,13 +14,18 @@
  
 </div>
  
-## The point of view
- 
-> Building useful things and learning in public.
- 
-- 👥 **0** followers · **0** following
- 
-*Small, useful work over vague claims.*
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=github-dark&mode=dark" alt="koerwen-zullo's GitHub Stats" width="49%" /> -->
+  <img src="https://streak-stats.demolab.com/?user=koerwen-zullo&theme=neon&hide_border=false&cache_seconds=86400" alt="koerwen-zullo's GitHub Streak"  />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=github-dark&mode=dark" alt="Koerwen Zullo's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=koerwen-zullo&theme=github-dark&mode=dark" alt="koerwen-zullo's Activity Graph" />
+</p>
  
 ## Top projects
  
