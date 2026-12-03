@@ -4,7 +4,7 @@
  
 # Koerwen Zullo
  
-> Technical founder
+  Aspiring Technical founder
  
 <p align="center">
   <p align="center">
@@ -22,9 +22,6 @@
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=github-dark&mode=dark" alt="Koerwen Zullo's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=koerwen-zullo&theme=github-dark&mode=dark" alt="koerwen-zullo's Activity Graph" />
 </p>
  
 ## Top projects
@@ -61,12 +58,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo stats visual" />
 </p>
- 
-## Momentum
- 
-<table>
-<tr><td align="center"><b>5</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>34</b><br/><sub>contributions</sub></td></tr>
-</table>
+
  
 ## Activity
  
