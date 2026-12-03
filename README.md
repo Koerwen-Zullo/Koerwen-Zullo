@@ -17,7 +17,7 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <!-- <img src="https://www.gitskins.com/api/section/stats?username=koerwen-zullo&theme=github-dark&mode=dark" alt="koerwen-zullo's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=koerwen-zullo&theme=neon&hide_border=false&cache_seconds=86400" alt="koerwen-zullo's GitHub Streak"  />
+  <img src="https://streak-stats.demolab.com/?user=koerwen-zullo&theme=neon&hide_border=false&cache_seconds=1800" alt="koerwen-zullo's GitHub Streak"  />
 </p>
 
 <p align="center">
