@@ -2,7 +2,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo hero visual" />
 </p>
 
-<p align="center"><b>Koerwen Zullo</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
+<p align="center"><b>Koerwen Zullo</b> · Aspiring Full-stack developer · Back-end Developer<br/><sub>Building in public on GitHub.</sub></p>
 
 <p align="center"><a href="https://github.com/koerwen-zullo">GitHub</a></p>
 
