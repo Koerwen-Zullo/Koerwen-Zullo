@@ -77,7 +77,7 @@
 ## Start a conversation
  
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo social visual" />
+  <a href="https://github.com" target="_blank"> <img src="https://www.gitskins.com/api/section/social?username=koerwen-zullo&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227185934%3Fv%3D4" alt="koerwen-zullo social visual" /></a>
 </p>
  
 <p align="center"><sub>Koerwen Zullo · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
